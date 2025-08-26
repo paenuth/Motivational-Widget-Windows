@@ -20,7 +20,7 @@ A lightweight, customizable desktop widget that displays a slideshow of images f
 ## 🚀 Installation
 
 ### Download Executable (Recommended)
-1. Download the latest release from the [Releases](https://github.com/PaenuthOtherProjs/Motivational-widget/releases) section
+1. Download the latest release from the [Releases](https://github.com/paenuth/Motivational-Widget-Windows/releases) section
 2. Scroll down to "Assets" and click the "MotivationWidget.exe" to download.
 3. Run the executable file - no installation needed!
 4. Note: This program is safe and secure. Kindly read the **Security and Privacy** section below for more info.
